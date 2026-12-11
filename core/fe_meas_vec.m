@@ -1,0 +1,6 @@
+function z = fe_meas_vec(stk, pcs, air, el, th)
+%FE_MEAS_VEC  Raw sensor vector (before sensor dynamics). Order = MeasBus.
+z = [stk.SOC; stk.V_cell; pcs.I_string; th.T_stack; th.T_loop; th.T_encl; ...
+     air.x_O2; air.x_H2; air.mdot_air; pcs.P_grid; pcs.P_aux; pcs.P_dc; ...
+     el.m_w; el.c_KOH; el.level; el.Vdot];
+end
